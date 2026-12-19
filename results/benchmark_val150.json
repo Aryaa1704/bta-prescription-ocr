@@ -1,0 +1,101 @@
+[
+  {
+    "model": "RapidOCR-PPOCRv4",
+    "postprocess": "raw",
+    "exact_match": 4.0,
+    "mean_cer": 0.7202,
+    "abstain_pct": 53.33,
+    "invalid_err_pct": 42.67,
+    "dangerous_err_pct": 0.0,
+    "clinical_risk": 1.3867,
+    "ms_per_img": 1065.3
+  },
+  {
+    "model": "RapidOCR-PPOCRv4",
+    "postprocess": "naive_snap",
+    "exact_match": 25.33,
+    "mean_cer": 0.6529,
+    "abstain_pct": 53.33,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 21.33,
+    "clinical_risk": 2.6667,
+    "ms_per_img": 1065.3
+  },
+  {
+    "model": "RapidOCR-PPOCRv4",
+    "postprocess": "gated",
+    "exact_match": 11.33,
+    "mean_cer": 0.8784,
+    "abstain_pct": 87.33,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 1.33,
+    "clinical_risk": 1.0067,
+    "ms_per_img": 1065.3
+  },
+  {
+    "model": "EasyOCR-CRNN",
+    "postprocess": "raw",
+    "exact_match": 0.67,
+    "mean_cer": 0.7123,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 98.0,
+    "dangerous_err_pct": 1.33,
+    "clinical_risk": 2.0933,
+    "ms_per_img": 1150.1
+  },
+  {
+    "model": "EasyOCR-CRNN",
+    "postprocess": "naive_snap",
+    "exact_match": 18.67,
+    "mean_cer": 0.6195,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 81.33,
+    "clinical_risk": 8.1333,
+    "ms_per_img": 1150.1
+  },
+  {
+    "model": "EasyOCR-CRNN",
+    "postprocess": "gated",
+    "exact_match": 1.33,
+    "mean_cer": 0.9783,
+    "abstain_pct": 97.33,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 1.33,
+    "clinical_risk": 1.1067,
+    "ms_per_img": 1150.1
+  },
+  {
+    "model": "TrOCR-base-handwritten",
+    "postprocess": "raw",
+    "exact_match": 11.33,
+    "mean_cer": 0.5215,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 86.67,
+    "dangerous_err_pct": 2.0,
+    "clinical_risk": 1.9333,
+    "ms_per_img": 1382.5
+  },
+  {
+    "model": "TrOCR-base-handwritten",
+    "postprocess": "naive_snap",
+    "exact_match": 62.0,
+    "mean_cer": 0.2542,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 38.0,
+    "clinical_risk": 3.8,
+    "ms_per_img": 1382.5
+  },
+  {
+    "model": "TrOCR-base-handwritten",
+    "postprocess": "gated",
+    "exact_match": 24.0,
+    "mean_cer": 0.7356,
+    "abstain_pct": 72.67,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 3.33,
+    "clinical_risk": 1.06,
+    "ms_per_img": 1382.5
+  }
+]

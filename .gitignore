@@ -1,0 +1,10 @@
+data/
+splits/
+__pycache__/
+*.pyc
+*.zip
+.venv/
+venv/
+tmp_*/
+weights/trocr-base-handwritten/*.safetensors
+weights/trocr-base-handwritten/*.bin

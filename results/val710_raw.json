@@ -1,0 +1,4972 @@
+[
+  {
+    "filename": "P4844.jpg",
+    "target": "xinc b",
+    "raw_text": "afine - is",
+    "conf": 0.6968,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5127.jpg",
+    "target": "voltalin",
+    "raw_text": "volt-velists",
+    "conf": 0.6216,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3099.jpg",
+    "target": "Histacin",
+    "raw_text": "Histocin .",
+    "conf": 0.6969,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2578.jpg",
+    "target": "Indo",
+    "raw_text": "- In. de.",
+    "conf": 0.6721,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4870.jpg",
+    "target": "xinc",
+    "raw_text": "yein c",
+    "conf": 0.7255,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2601.jpg",
+    "target": "Azinil",
+    "raw_text": "A ziril .",
+    "conf": 0.7721,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2932.jpg",
+    "target": "Becobion",
+    "raw_text": "becobion .",
+    "conf": 0.8414,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2296.jpg",
+    "target": "Doxiva",
+    "raw_text": "\" Dosiva",
+    "conf": 0.6787,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2316.jpg",
+    "target": "Calboral-D",
+    "raw_text": "Culbo - D.",
+    "conf": 0.8085,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2953.jpg",
+    "target": "Barbit",
+    "raw_text": "barbif",
+    "conf": 0.7612,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2529.jpg",
+    "target": "Nexum",
+    "raw_text": "Nexum .",
+    "conf": 0.8852,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5300.jpg",
+    "target": "retinol",
+    "raw_text": "feuthin VI",
+    "conf": 0.57,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4694.jpg",
+    "target": "syp",
+    "raw_text": "say p.",
+    "conf": 0.8122,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3232.jpg",
+    "target": "Histacin",
+    "raw_text": "Histacin .",
+    "conf": 0.7918,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1611.jpg",
+    "target": "Denixil 0.5",
+    "raw_text": "Deixil O.S.",
+    "conf": 0.7531,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4441.jpg",
+    "target": "Montelukast",
+    "raw_text": ". Montelu Kart",
+    "conf": 0.7769,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2676.jpg",
+    "target": "Spilac",
+    "raw_text": "spilae",
+    "conf": 0.8251,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4392.jpg",
+    "target": "Tablet",
+    "raw_text": "Tabs .",
+    "conf": 0.771,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4274.jpg",
+    "target": "Abasaglar",
+    "raw_text": "Aba Saglaiz",
+    "conf": 0.7738,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3660.jpg",
+    "target": "Cotrim",
+    "raw_text": "Cotnim .",
+    "conf": 0.8617,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4730.jpg",
+    "target": "5% dns",
+    "raw_text": "5\"Y. DNS",
+    "conf": 0.8247,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4179.jpg",
+    "target": "Bicozin",
+    "raw_text": "\" Bicozins .",
+    "conf": 0.5655,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2792.jpg",
+    "target": "Lactomore",
+    "raw_text": "lactomore .",
+    "conf": 0.75,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2165.jpg",
+    "target": "Nexe",
+    "raw_text": "none",
+    "conf": 0.8228,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5560.jpg",
+    "target": "domin",
+    "raw_text": "Domingon",
+    "conf": 0.6836,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2919.jpg",
+    "target": "Fenix-V",
+    "raw_text": "Fesix - V.",
+    "conf": 0.6543,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5221.jpg",
+    "target": "oricef",
+    "raw_text": "Office of",
+    "conf": 0.8437,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1302.jpg",
+    "target": "Tab.Don-A",
+    "raw_text": "\" Pub. Don-rd",
+    "conf": 0.6454,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3799.jpg",
+    "target": "Napa",
+    "raw_text": "NCPA .",
+    "conf": 0.7541,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5558.jpg",
+    "target": "lytex",
+    "raw_text": "LY tex.",
+    "conf": 0.6874,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4275.jpg",
+    "target": "Diet",
+    "raw_text": "dief .",
+    "conf": 0.9534,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2876.jpg",
+    "target": "Ofran",
+    "raw_text": "- Orfoum .",
+    "conf": 0.6482,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4562.jpg",
+    "target": "avolac",
+    "raw_text": "Avolve .",
+    "conf": 0.8261,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2433.jpg",
+    "target": "Nexe mups",
+    "raw_text": "Nexie temps .",
+    "conf": 0.7978,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3695.jpg",
+    "target": "Inf.",
+    "raw_text": "In f.",
+    "conf": 0.7718,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4268.jpg",
+    "target": "Tablet",
+    "raw_text": "\" Tab .",
+    "conf": 0.7512,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2581.jpg",
+    "target": "Esmax",
+    "raw_text": "Essna X",
+    "conf": 0.6712,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4496.jpg",
+    "target": "actrapid",
+    "raw_text": "Actreapid",
+    "conf": 0.841,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4739.jpg",
+    "target": "cabretol cr",
+    "raw_text": "cabretol CR",
+    "conf": 0.8051,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5571.jpg",
+    "target": "ponsal",
+    "raw_text": "Pimisal",
+    "conf": 0.7929,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1616.jpg",
+    "target": "Toramex 10",
+    "raw_text": "Toramex 10",
+    "conf": 0.9231,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3156.jpg",
+    "target": "Matina",
+    "raw_text": "maxing",
+    "conf": 0.7336,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3258.jpg",
+    "target": "Ansulin R",
+    "raw_text": "Annusulin R",
+    "conf": 0.7562,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1429.jpg",
+    "target": "Max Pro",
+    "raw_text": "Max Pro",
+    "conf": 0.8824,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1276.jpg",
+    "target": "Tomdolin",
+    "raw_text": "1 Translation .",
+    "conf": 0.7815,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4362.jpg",
+    "target": "Rolac",
+    "raw_text": "Rolac",
+    "conf": 0.7089,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2835.jpg",
+    "target": "Nexum",
+    "raw_text": "wexure .",
+    "conf": 0.7455,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5216.jpg",
+    "target": "nexe",
+    "raw_text": "NEX",
+    "conf": 0.8066,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4581.jpg",
+    "target": "xinc b",
+    "raw_text": "xine - B.",
+    "conf": 0.7537,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4162.jpg",
+    "target": "Regler",
+    "raw_text": "Reglay .",
+    "conf": 0.8031,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2938.jpg",
+    "target": "Neuro-B",
+    "raw_text": "Neuro is",
+    "conf": 0.6689,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1825.jpg",
+    "target": "Prnzofress",
+    "raw_text": "2 Protodress .",
+    "conf": 0.5742,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1901.jpg",
+    "target": "Bisoren",
+    "raw_text": "Boisomen .",
+    "conf": 0.5969,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3460.jpg",
+    "target": "Tab:",
+    "raw_text": "To ?",
+    "conf": 0.4462,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5324.jpg",
+    "target": "purisal",
+    "raw_text": "purrisal",
+    "conf": 0.8614,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2593.jpg",
+    "target": "Don-A",
+    "raw_text": "Don- A",
+    "conf": 0.7829,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2029.jpg",
+    "target": "Rofip",
+    "raw_text": "2 1 2 Philip .",
+    "conf": 0.5029,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2429.jpg",
+    "target": "Pantonix",
+    "raw_text": "Pantorix",
+    "conf": 0.9274,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4662.jpg",
+    "target": "coral cal",
+    "raw_text": "coral coal .",
+    "conf": 0.8314,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2175.jpg",
+    "target": "Indever",
+    "raw_text": "index .",
+    "conf": 0.7582,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4248.jpg",
+    "target": "Cefuroxime",
+    "raw_text": "refractive .",
+    "conf": 0.7854,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2266.jpg",
+    "target": "Rabe",
+    "raw_text": "Rabe",
+    "conf": 0.7967,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1631.jpg",
+    "target": "Neuro-B",
+    "raw_text": "neurs .",
+    "conf": 0.7753,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2286.jpg",
+    "target": "Microgest",
+    "raw_text": "Missessess",
+    "conf": 0.6829,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1439.jpg",
+    "target": "Faropen",
+    "raw_text": "2 Farren .",
+    "conf": 0.7873,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2329.jpg",
+    "target": "Geoton",
+    "raw_text": "aerofon .",
+    "conf": 0.7282,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3477.jpg",
+    "target": "Inj",
+    "raw_text": "lnj",
+    "conf": 0.7202,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1389.jpg",
+    "target": "Tab. Rupa",
+    "raw_text": "6 Feb. Rupa",
+    "conf": 0.8678,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4186.jpg",
+    "target": "Rolac",
+    "raw_text": "Rofae",
+    "conf": 0.86,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2239.jpg",
+    "target": "Calbo-D",
+    "raw_text": "calbo-D",
+    "conf": 0.9598,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2367.jpg",
+    "target": "Keto",
+    "raw_text": "KKETS",
+    "conf": 0.5752,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1166.jpg",
+    "target": "Viglimet",
+    "raw_text": "original",
+    "conf": 0.6299,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4310.jpg",
+    "target": "Cotson",
+    "raw_text": "Cotton .",
+    "conf": 0.7874,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1928.jpg",
+    "target": "Zymef",
+    "raw_text": "A brief",
+    "conf": 0.5395,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4422.jpg",
+    "target": "Ceftriaxone",
+    "raw_text": "enfiltration",
+    "conf": 0.696,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4908.jpg",
+    "target": "histacin",
+    "raw_text": "Histacin .",
+    "conf": 0.8274,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1416.jpg",
+    "target": "Alfane",
+    "raw_text": "Alfane .",
+    "conf": 0.7648,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3020.jpg",
+    "target": "Novelin lite",
+    "raw_text": "Novelin bite .",
+    "conf": 0.8269,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1408.jpg",
+    "target": "Nexum Mups",
+    "raw_text": "\" Seneca buys",
+    "conf": 0.6373,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4144.jpg",
+    "target": "Alatrol",
+    "raw_text": "A 1sat-icor .",
+    "conf": 0.6397,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4194.jpg",
+    "target": "Normal",
+    "raw_text": "Normal",
+    "conf": 0.6142,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2108.jpg",
+    "target": "Efodio",
+    "raw_text": "3 Efodio",
+    "conf": 0.7643,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2527.jpg",
+    "target": "Axim CV",
+    "raw_text": "Axim CV .",
+    "conf": 0.7077,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4193.jpg",
+    "target": "Alcet",
+    "raw_text": "A.A.I.ET",
+    "conf": 0.5478,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1410.jpg",
+    "target": "relenten",
+    "raw_text": "relenten .",
+    "conf": 0.9121,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1317.jpg",
+    "target": "Tab. Epitra",
+    "raw_text": "Delo . Reprise .",
+    "conf": 0.7097,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5439.jpg",
+    "target": "clonapex",
+    "raw_text": "Clonapex",
+    "conf": 0.8488,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2949.jpg",
+    "target": "Folzin-Cl",
+    "raw_text": "Folder's act",
+    "conf": 0.5586,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2565.jpg",
+    "target": "Xylio",
+    "raw_text": "2 \" XY2F10.",
+    "conf": 0.3238,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2389.jpg",
+    "target": "Zo-mups",
+    "raw_text": "zo-nuegno",
+    "conf": 0.6524,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2050.jpg",
+    "target": "Calboral Dx",
+    "raw_text": "Colbon ) Dr.",
+    "conf": 0.6911,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3473.jpg",
+    "target": "Metronidazole",
+    "raw_text": "retronidazole",
+    "conf": 0.8489,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2976.jpg",
+    "target": "Zimax",
+    "raw_text": "ziimago",
+    "conf": 0.7043,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3886.jpg",
+    "target": "Omep",
+    "raw_text": "o map .",
+    "conf": 0.8069,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3984.jpg",
+    "target": "Tablet",
+    "raw_text": "- Tab.",
+    "conf": 0.726,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5491.jpg",
+    "target": "nexe",
+    "raw_text": "nuxe",
+    "conf": 0.7639,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1974.jpg",
+    "target": "Denixil",
+    "raw_text": "Derixil",
+    "conf": 0.7481,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2491.jpg",
+    "target": "Frenxit",
+    "raw_text": "Fresmit .",
+    "conf": 0.6895,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3724.jpg",
+    "target": "RBS",
+    "raw_text": "rBS",
+    "conf": 0.7902,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4757.jpg",
+    "target": "levofloxacin",
+    "raw_text": "Levofloxacin .",
+    "conf": 0.9326,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1535.jpg",
+    "target": "Radiflex",
+    "raw_text": "Nadi-Alex .",
+    "conf": 0.758,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4826.jpg",
+    "target": "nalbun-1",
+    "raw_text": "Nalbun-I",
+    "conf": 0.9509,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2764.jpg",
+    "target": "Nexe",
+    "raw_text": "nexnex",
+    "conf": 0.7619,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2490.jpg",
+    "target": "Calboral-D",
+    "raw_text": "calbo-D",
+    "conf": 0.9576,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3471.jpg",
+    "target": "Inj.",
+    "raw_text": "lnj.",
+    "conf": 0.7659,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2302.jpg",
+    "target": "Rephaston",
+    "raw_text": ". Repheston-",
+    "conf": 0.7476,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5284.jpg",
+    "target": "roclav",
+    "raw_text": "REO clean .",
+    "conf": 0.7437,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4314.jpg",
+    "target": "Tablet",
+    "raw_text": "Tab .",
+    "conf": 0.7196,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3223.jpg",
+    "target": "Micoral gel",
+    "raw_text": "MICORIAL QEL",
+    "conf": 0.6799,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4885.jpg",
+    "target": "napa",
+    "raw_text": "napa",
+    "conf": 0.912,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2614.jpg",
+    "target": "Ace Power",
+    "raw_text": "All Power .",
+    "conf": 0.8237,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1292.jpg",
+    "target": "Nutrifil Gold",
+    "raw_text": "Norfriftists",
+    "conf": 0.5418,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5033.jpg",
+    "target": "kacin",
+    "raw_text": "kacin .",
+    "conf": 0.7069,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2549.jpg",
+    "target": "Medi Plus",
+    "raw_text": "Medi pins",
+    "conf": 0.7448,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1135.jpg",
+    "target": "Don A",
+    "raw_text": "# Donna .",
+    "conf": 0.677,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2615.jpg",
+    "target": "Rupa",
+    "raw_text": "\" Rupa I",
+    "conf": 0.8332,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2713.jpg",
+    "target": "Xamic",
+    "raw_text": "Xami c",
+    "conf": 0.787,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3286.jpg",
+    "target": "Omeprazole",
+    "raw_text": "omeprazole",
+    "conf": 0.79,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1306.jpg",
+    "target": "Tab. Neuro-B",
+    "raw_text": "reb. Neuros",
+    "conf": 0.779,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4195.jpg",
+    "target": "Aropen",
+    "raw_text": "Aropen .",
+    "conf": 0.9461,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1788.jpg",
+    "target": "maxrin",
+    "raw_text": "maxin .",
+    "conf": 0.7864,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3704.jpg",
+    "target": "Flugal",
+    "raw_text": "Frugal",
+    "conf": 0.8616,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3412.jpg",
+    "target": "Ascoson",
+    "raw_text": "Ascoson .",
+    "conf": 0.8501,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3098.jpg",
+    "target": "Dexa",
+    "raw_text": "dexa",
+    "conf": 0.8979,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4861.jpg",
+    "target": "vasco",
+    "raw_text": "vasco",
+    "conf": 0.9395,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2847.jpg",
+    "target": "Specbac",
+    "raw_text": "SPECBAC",
+    "conf": 0.8449,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4707.jpg",
+    "target": "nalbun 2",
+    "raw_text": "nalbun-2",
+    "conf": 0.7647,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2806.jpg",
+    "target": "Fixgut",
+    "raw_text": "Fixer . \"",
+    "conf": 0.5843,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2035.jpg",
+    "target": "Napa extra",
+    "raw_text": "complete extra .",
+    "conf": 0.7016,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3624.jpg",
+    "target": "Follison",
+    "raw_text": "FOLLS ON",
+    "conf": 0.6155,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2461.jpg",
+    "target": "Mecol",
+    "raw_text": "mecol .",
+    "conf": 0.797,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2435.jpg",
+    "target": "Dezlo",
+    "raw_text": "De 2.Lo.",
+    "conf": 0.6034,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4935.jpg",
+    "target": "protein",
+    "raw_text": "Prote in",
+    "conf": 0.8405,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3865.jpg",
+    "target": "Avolac",
+    "raw_text": "1tho lace .",
+    "conf": 0.717,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1312.jpg",
+    "target": "Tab. Calboral",
+    "raw_text": "rub . Cultural",
+    "conf": 0.7845,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1486.jpg",
+    "target": "Asynta max",
+    "raw_text": "A. Syntaxonous .",
+    "conf": 0.7405,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1378.jpg",
+    "target": "Neuroxen",
+    "raw_text": "nemoxed .",
+    "conf": 0.8088,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5028.jpg",
+    "target": "mucolyt",
+    "raw_text": "mucky !",
+    "conf": 0.7731,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3803.jpg",
+    "target": "Meropen",
+    "raw_text": "mercopen .",
+    "conf": 0.8688,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3146.jpg",
+    "target": "Napa",
+    "raw_text": "napa",
+    "conf": 0.8945,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3082.jpg",
+    "target": "Neuro-B",
+    "raw_text": "neussons",
+    "conf": 0.6501,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5332.jpg",
+    "target": "monfast",
+    "raw_text": "Monfast",
+    "conf": 0.7764,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1477.jpg",
+    "target": "Dexter",
+    "raw_text": "2 1 Detector .",
+    "conf": 0.5616,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2902.jpg",
+    "target": "Montene",
+    "raw_text": "monfline .",
+    "conf": 0.7351,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3496.jpg",
+    "target": "Omeprazole",
+    "raw_text": "Omega role .",
+    "conf": 0.7524,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3448.jpg",
+    "target": "Tab.",
+    "raw_text": "Tob .",
+    "conf": 0.8954,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5373.jpg",
+    "target": "nervion",
+    "raw_text": "Nervion",
+    "conf": 0.9043,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2383.jpg",
+    "target": "Beklo 10",
+    "raw_text": "Berlio 10 .",
+    "conf": 0.7521,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2929.jpg",
+    "target": "Dexlor",
+    "raw_text": "Denior",
+    "conf": 0.7271,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2415.jpg",
+    "target": "Actilac",
+    "raw_text": "Aetilac .",
+    "conf": 0.7861,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2672.jpg",
+    "target": "Top",
+    "raw_text": "To p.i",
+    "conf": 0.8878,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4845.jpg",
+    "target": "diet",
+    "raw_text": "\" stated",
+    "conf": 0.7512,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1451.jpg",
+    "target": "Sefra",
+    "raw_text": "5 Seta",
+    "conf": 0.5926,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4653.jpg",
+    "target": "clindamycin",
+    "raw_text": "climctorrycin .",
+    "conf": 0.7121,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3815.jpg",
+    "target": "CBC",
+    "raw_text": "e B.E.",
+    "conf": 0.749,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2514.jpg",
+    "target": "PG",
+    "raw_text": "2. P.G.",
+    "conf": 0.5608,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1261.jpg",
+    "target": "Combicid",
+    "raw_text": "2 Combined",
+    "conf": 0.5687,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2224.jpg",
+    "target": "Fentizol",
+    "raw_text": "- Fenticoi .",
+    "conf": 0.5601,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2364.jpg",
+    "target": "Maxima",
+    "raw_text": "maxima .",
+    "conf": 0.8143,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4647.jpg",
+    "target": "high",
+    "raw_text": "\" \" I say ,",
+    "conf": 0.5094,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4021.jpg",
+    "target": "Cortan",
+    "raw_text": "contan .",
+    "conf": 0.8663,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4018.jpg",
+    "target": "Tablet",
+    "raw_text": "Ta lo .",
+    "conf": 0.6281,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5092.jpg",
+    "target": "deflaxen",
+    "raw_text": "deflaxen .",
+    "conf": 0.861,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3044.jpg",
+    "target": "Calcor-Dx",
+    "raw_text": "excelsorption",
+    "conf": 0.4853,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4930.jpg",
+    "target": "ointment",
+    "raw_text": "ointment .",
+    "conf": 0.8087,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1702.jpg",
+    "target": "Lubilax 24",
+    "raw_text": "Lubbilix sur",
+    "conf": 0.6976,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4551.jpg",
+    "target": "tab",
+    "raw_text": "ras",
+    "conf": 0.8941,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2683.jpg",
+    "target": "Nervion",
+    "raw_text": "Nervion ,",
+    "conf": 0.8912,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5031.jpg",
+    "target": "anadol",
+    "raw_text": "anal sl",
+    "conf": 0.5615,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1841.jpg",
+    "target": "Dexter",
+    "raw_text": "2 Dextic .",
+    "conf": 0.5134,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1154.jpg",
+    "target": "Reelife",
+    "raw_text": "2 . Reelife .",
+    "conf": 0.6692,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1304.jpg",
+    "target": "cap. Esprazo",
+    "raw_text": "ced. Esproto",
+    "conf": 0.6961,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2454.jpg",
+    "target": "Rosetor",
+    "raw_text": "2 Racketor .",
+    "conf": 0.769,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3186.jpg",
+    "target": "Renova",
+    "raw_text": "REinous .",
+    "conf": 0.6955,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2405.jpg",
+    "target": "Indevex",
+    "raw_text": "Indexer .",
+    "conf": 0.7745,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3057.jpg",
+    "target": "Anitip",
+    "raw_text": "Aonipo",
+    "conf": 0.4532,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3868.jpg",
+    "target": "Rolac",
+    "raw_text": "ROLA E",
+    "conf": 0.6554,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5389.jpg",
+    "target": "napa",
+    "raw_text": "Nap ex",
+    "conf": 0.7182,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3974.jpg",
+    "target": "Meropenem",
+    "raw_text": "Metropolitan",
+    "conf": 0.7381,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5080.jpg",
+    "target": "criptin",
+    "raw_text": "Cripptin .",
+    "conf": 0.787,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5309.jpg",
+    "target": "rolac",
+    "raw_text": "Rolac",
+    "conf": 0.819,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1184.jpg",
+    "target": "Flucloxin",
+    "raw_text": "4 Lincoln .",
+    "conf": 0.5742,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2021.jpg",
+    "target": "Telfro max",
+    "raw_text": "1 1 1 .",
+    "conf": 0.544,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5449.jpg",
+    "target": "supp",
+    "raw_text": "Supp .",
+    "conf": 0.9196,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4989.jpg",
+    "target": "omeprazole",
+    "raw_text": "ome-purpose",
+    "conf": 0.7264,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4734.jpg",
+    "target": "omep",
+    "raw_text": "0 step .",
+    "conf": 0.767,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4231.jpg",
+    "target": "Supp.",
+    "raw_text": "supp .",
+    "conf": 0.9236,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1839.jpg",
+    "target": "Gintex",
+    "raw_text": "6 integ-",
+    "conf": 0.4742,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1856.jpg",
+    "target": "Zollium",
+    "raw_text": "2 2x1living .",
+    "conf": 0.6053,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1826.jpg",
+    "target": "Ecosprin Plus",
+    "raw_text": "E. Lozfrin play .",
+    "conf": 0.5866,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3389.jpg",
+    "target": "Fimoxyclav",
+    "raw_text": "FIMOXY clear",
+    "conf": 0.6925,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2977.jpg",
+    "target": "Bilista",
+    "raw_text": "sILISKA",
+    "conf": 0.6509,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4785.jpg",
+    "target": "emistat",
+    "raw_text": "Emistate .",
+    "conf": 0.7517,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4366.jpg",
+    "target": "Ceftriaxone",
+    "raw_text": "cets to improve .",
+    "conf": 0.6489,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3073.jpg",
+    "target": "Calcor-D",
+    "raw_text": "calcot -s",
+    "conf": 0.757,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4521.jpg",
+    "target": "tofen",
+    "raw_text": "To fen .",
+    "conf": 0.8373,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1945.jpg",
+    "target": "Revocit",
+    "raw_text": "Revocit .",
+    "conf": 0.7864,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3488.jpg",
+    "target": "tab.",
+    "raw_text": "tpb .",
+    "conf": 0.7113,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1333.jpg",
+    "target": "Emjard",
+    "raw_text": "6. Empard",
+    "conf": 0.6054,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5071.jpg",
+    "target": "napa one",
+    "raw_text": "Napa one",
+    "conf": 0.9434,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1887.jpg",
+    "target": "xyril",
+    "raw_text": "2 years ?",
+    "conf": 0.6041,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5318.jpg",
+    "target": "montene",
+    "raw_text": "most one",
+    "conf": 0.5735,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1326.jpg",
+    "target": "Greenox",
+    "raw_text": "Greenox",
+    "conf": 0.8001,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4719.jpg",
+    "target": "hansol",
+    "raw_text": "Harris 0 )",
+    "conf": 0.7321,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1443.jpg",
+    "target": "Empofi",
+    "raw_text": "6 Empsli .",
+    "conf": 0.6722,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4230.jpg",
+    "target": "Histat",
+    "raw_text": "His two",
+    "conf": 0.67,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3567.jpg",
+    "target": "Flucloxacillin",
+    "raw_text": "Flucloxacillin .",
+    "conf": 0.8403,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1466.jpg",
+    "target": "Denixil",
+    "raw_text": "2 Derixil",
+    "conf": 0.6999,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1615.jpg",
+    "target": "TAB. PENOULY",
+    "raw_text": "clab . Renouit .",
+    "conf": 0.5413,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4354.jpg",
+    "target": "Ansulin",
+    "raw_text": "Annoulin .",
+    "conf": 0.7818,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2658.jpg",
+    "target": "Flux",
+    "raw_text": "Flux s",
+    "conf": 0.832,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2386.jpg",
+    "target": "Tevox 500",
+    "raw_text": "\" Levox 500",
+    "conf": 0.8618,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1290.jpg",
+    "target": "Cildip 10",
+    "raw_text": "cildip to",
+    "conf": 0.6844,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3726.jpg",
+    "target": "Diet",
+    "raw_text": "\" Die-",
+    "conf": 0.7518,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2930.jpg",
+    "target": "Purifen",
+    "raw_text": "Pursifen .",
+    "conf": 0.8958,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3953.jpg",
+    "target": "Capsule",
+    "raw_text": "- Cap.",
+    "conf": 0.8763,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5360.jpg",
+    "target": "vonocab",
+    "raw_text": "Vonocab",
+    "conf": 0.7871,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4775.jpg",
+    "target": "optimox",
+    "raw_text": "optim ox .",
+    "conf": 0.7624,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1640.jpg",
+    "target": "Dekalin",
+    "raw_text": "DeKalin-",
+    "conf": 0.8286,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3055.jpg",
+    "target": "MaxPro",
+    "raw_text": "max.",
+    "conf": 0.5139,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2349.jpg",
+    "target": "Othera",
+    "raw_text": " , Othura",
+    "conf": 0.7875,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3106.jpg",
+    "target": "RTV",
+    "raw_text": "RTV .",
+    "conf": 0.7865,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2187.jpg",
+    "target": "Coragen-D",
+    "raw_text": ". Coralgem-D",
+    "conf": 0.7664,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4966.jpg",
+    "target": "toco",
+    "raw_text": "to Co",
+    "conf": 0.7804,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5051.jpg",
+    "target": "alafix",
+    "raw_text": "Alafito",
+    "conf": 0.7829,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1239.jpg",
+    "target": "Coralcal DX",
+    "raw_text": "corgal in",
+    "conf": 0.7928,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2720.jpg",
+    "target": "Furocef",
+    "raw_text": "Furoced .",
+    "conf": 0.768,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3479.jpg",
+    "target": "Emistat",
+    "raw_text": "Emitat .",
+    "conf": 0.8949,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4047.jpg",
+    "target": "DDR",
+    "raw_text": "DD 12",
+    "conf": 0.8309,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1404.jpg",
+    "target": "Tab.  NEXUM",
+    "raw_text": "i tab . hexum .",
+    "conf": 0.6463,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4265.jpg",
+    "target": "Capsule",
+    "raw_text": "Cap",
+    "conf": 0.9131,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2197.jpg",
+    "target": "Dexter",
+    "raw_text": "2 Duytre .",
+    "conf": 0.635,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4479.jpg",
+    "target": "cap",
+    "raw_text": "Co p.",
+    "conf": 0.8161,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3455.jpg",
+    "target": "Omidon",
+    "raw_text": "0mids n.",
+    "conf": 0.5958,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5315.jpg",
+    "target": "pase",
+    "raw_text": "PAS E",
+    "conf": 0.8026,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5483.jpg",
+    "target": "femotol",
+    "raw_text": "Femoto )",
+    "conf": 0.8198,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3677.jpg",
+    "target": "Nebulization",
+    "raw_text": "Nebulization",
+    "conf": 0.9748,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2085.jpg",
+    "target": "Fusid Plus",
+    "raw_text": "finsid fly .",
+    "conf": 0.8016,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3120.jpg",
+    "target": "Monas",
+    "raw_text": "Monas .",
+    "conf": 0.8801,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5288.jpg",
+    "target": "axim cv",
+    "raw_text": "Ax'm ever .",
+    "conf": 0.7101,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4379.jpg",
+    "target": "Voltalin",
+    "raw_text": "voltalin .",
+    "conf": 0.7713,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2510.jpg",
+    "target": "Xyril",
+    "raw_text": "your-",
+    "conf": 0.4891,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4555.jpg",
+    "target": "tab",
+    "raw_text": "Tab",
+    "conf": 0.7116,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2007.jpg",
+    "target": "Zovic Gold",
+    "raw_text": "Zonic GIS",
+    "conf": 0.7416,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1588.jpg",
+    "target": "Emezrd",
+    "raw_text": "5 External links .",
+    "conf": 0.6265,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P5386.jpg",
+    "target": "filmet",
+    "raw_text": "film-",
+    "conf": 0.7338,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2420.jpg",
+    "target": "Rotalac",
+    "raw_text": "Rotalac .",
+    "conf": 0.9191,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2479.jpg",
+    "target": "Nexe",
+    "raw_text": "\" NEXE",
+    "conf": 0.7772,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3261.jpg",
+    "target": "Emistat",
+    "raw_text": "Ems , start",
+    "conf": 0.6346,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5335.jpg",
+    "target": "nexe mups",
+    "raw_text": "Nepe Murpas",
+    "conf": 0.7802,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4882.jpg",
+    "target": "renova",
+    "raw_text": "Reno vn.",
+    "conf": 0.7628,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2183.jpg",
+    "target": "Tryptin",
+    "raw_text": "1 Treyphin .",
+    "conf": 0.7265,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3051.jpg",
+    "target": "Neuro-B",
+    "raw_text": "Neuro's",
+    "conf": 0.8611,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5306.jpg",
+    "target": "ostocal",
+    "raw_text": "Ostoend",
+    "conf": 0.6745,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5524.jpg",
+    "target": "ratinol",
+    "raw_text": "Rectin of",
+    "conf": 0.7647,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1647.jpg",
+    "target": "Naprox",
+    "raw_text": "Naprox",
+    "conf": 0.7758,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5323.jpg",
+    "target": "flamyd",
+    "raw_text": "Flamed .",
+    "conf": 0.7236,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1602.jpg",
+    "target": "Escilex",
+    "raw_text": "E skiley .",
+    "conf": 0.7389,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5530.jpg",
+    "target": "emep",
+    "raw_text": "Emep",
+    "conf": 0.8554,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3135.jpg",
+    "target": "Thyrox",
+    "raw_text": "Thy rose .",
+    "conf": 0.8074,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2129.jpg",
+    "target": "Telmivas",
+    "raw_text": "1 Telminas .",
+    "conf": 0.6505,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3800.jpg",
+    "target": "CRP",
+    "raw_text": "CEP 1",
+    "conf": 0.7253,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5448.jpg",
+    "target": "voltalin",
+    "raw_text": "voltenlin .",
+    "conf": 0.6967,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2107.jpg",
+    "target": "Toradolin",
+    "raw_text": "Toxidolin .",
+    "conf": 0.657,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2451.jpg",
+    "target": "Arlin",
+    "raw_text": "ARLIN",
+    "conf": 0.7074,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3968.jpg",
+    "target": "Emep",
+    "raw_text": "Emp",
+    "conf": 0.878,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3709.jpg",
+    "target": "Ursocol",
+    "raw_text": "Ursocol",
+    "conf": 0.7141,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2523.jpg",
+    "target": "Texit",
+    "raw_text": "Texi it",
+    "conf": 0.6711,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2303.jpg",
+    "target": "Ferti-Q",
+    "raw_text": " . Forti-ca",
+    "conf": 0.7829,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3880.jpg",
+    "target": "Rolac",
+    "raw_text": "Rolae",
+    "conf": 0.7602,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5425.jpg",
+    "target": "omidon",
+    "raw_text": "0midon .",
+    "conf": 0.9023,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5004.jpg",
+    "target": "voltalin",
+    "raw_text": "Voltalin .",
+    "conf": 0.7922,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2572.jpg",
+    "target": "Apeclo",
+    "raw_text": "A peelo .",
+    "conf": 0.8127,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2804.jpg",
+    "target": "Lacto",
+    "raw_text": "Laen .",
+    "conf": 0.852,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1281.jpg",
+    "target": "Zymet Pro",
+    "raw_text": "Zymet fro",
+    "conf": 0.7509,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5074.jpg",
+    "target": "denvar",
+    "raw_text": "Denver",
+    "conf": 0.9479,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2746.jpg",
+    "target": "Vonocab",
+    "raw_text": "Vonocab",
+    "conf": 0.7775,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5201.jpg",
+    "target": "axon",
+    "raw_text": "4 Ax on",
+    "conf": 0.6792,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5244.jpg",
+    "target": "dextac",
+    "raw_text": "dextre .",
+    "conf": 0.7977,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1599.jpg",
+    "target": "Rosu 10",
+    "raw_text": "\" Rosen 10 .",
+    "conf": 0.7338,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3566.jpg",
+    "target": "Injection",
+    "raw_text": "In ) .",
+    "conf": 0.764,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4756.jpg",
+    "target": "trum-3",
+    "raw_text": "Trum- 3",
+    "conf": 0.8836,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2891.jpg",
+    "target": "Reef-Dx",
+    "raw_text": "\" Race for Dr.",
+    "conf": 0.561,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2104.jpg",
+    "target": "vigorex",
+    "raw_text": "origorup",
+    "conf": 0.6336,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3483.jpg",
+    "target": "Nalbun - 2",
+    "raw_text": "Nalbun-2",
+    "conf": 0.7353,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1753.jpg",
+    "target": "Torax",
+    "raw_text": "TODA",
+    "conf": 0.6455,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3188.jpg",
+    "target": "Ceevit",
+    "raw_text": "c exert it",
+    "conf": 0.662,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3788.jpg",
+    "target": "Nasal",
+    "raw_text": "Nasal",
+    "conf": 0.9091,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2548.jpg",
+    "target": "Roclav",
+    "raw_text": "Roclav",
+    "conf": 0.8815,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4909.jpg",
+    "target": "o2 inhalation",
+    "raw_text": "02 Inhalation",
+    "conf": 0.9218,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5390.jpg",
+    "target": "motigut",
+    "raw_text": "Motigent",
+    "conf": 0.793,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2645.jpg",
+    "target": "Ambrox",
+    "raw_text": "Ambrox .",
+    "conf": 0.7927,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4069.jpg",
+    "target": "Hepanor",
+    "raw_text": "Hepcino H.",
+    "conf": 0.7745,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2164.jpg",
+    "target": "clavutil",
+    "raw_text": "cravutil .",
+    "conf": 0.7925,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4968.jpg",
+    "target": "ceftriaxone",
+    "raw_text": "ceftriaxone",
+    "conf": 0.8757,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2113.jpg",
+    "target": "Ecosprin",
+    "raw_text": "ECOSYNIL",
+    "conf": 0.5928,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2904.jpg",
+    "target": "Gestrenol",
+    "raw_text": "Geotsens ,",
+    "conf": 0.7729,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3119.jpg",
+    "target": "Fexofast",
+    "raw_text": "flexalcast .",
+    "conf": 0.6275,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4304.jpg",
+    "target": "Voltalin",
+    "raw_text": "voltal to film .",
+    "conf": 0.4955,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2983.jpg",
+    "target": "Zesup",
+    "raw_text": "2 Setup .",
+    "conf": 0.7879,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4867.jpg",
+    "target": "nalbun-2",
+    "raw_text": "alalbum-z",
+    "conf": 0.7334,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3190.jpg",
+    "target": "Alcef",
+    "raw_text": "AICET",
+    "conf": 0.7287,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5084.jpg",
+    "target": "flubex",
+    "raw_text": "Flubec",
+    "conf": 0.7398,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1335.jpg",
+    "target": "Maxrin",
+    "raw_text": "maxrin .",
+    "conf": 0.872,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1585.jpg",
+    "target": "Escilex 5",
+    "raw_text": "E sidex 5",
+    "conf": 0.4589,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4523.jpg",
+    "target": "drop",
+    "raw_text": "drop",
+    "conf": 0.6251,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4596.jpg",
+    "target": "abasaglar",
+    "raw_text": "Abascopy lory",
+    "conf": 0.5799,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1319.jpg",
+    "target": "Tab. Algin",
+    "raw_text": "Cox Plain .",
+    "conf": 0.482,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3951.jpg",
+    "target": "Paracetamol",
+    "raw_text": "parance control",
+    "conf": 0.4894,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1475.jpg",
+    "target": "Neuroxen",
+    "raw_text": "4 Neumoxen .",
+    "conf": 0.7845,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1794.jpg",
+    "target": "Domin",
+    "raw_text": "2 Women's",
+    "conf": 0.6688,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2829.jpg",
+    "target": "Clofenal",
+    "raw_text": "6 clafnae .",
+    "conf": 0.6939,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1805.jpg",
+    "target": "Rosuva",
+    "raw_text": "Rosuna",
+    "conf": 0.7004,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5022.jpg",
+    "target": "tryptin",
+    "raw_text": "Topp the",
+    "conf": 0.7213,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2628.jpg",
+    "target": "Rosu",
+    "raw_text": "Rossus",
+    "conf": 0.4593,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3879.jpg",
+    "target": "Axim",
+    "raw_text": "axim .",
+    "conf": 0.5302,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3413.jpg",
+    "target": "V-plex",
+    "raw_text": "VP.P.P.P.P.P.P.P.P.P.P.P.P.P.P.P.",
+    "conf": 0.6101,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2481.jpg",
+    "target": "Doxicap",
+    "raw_text": "2 Boxicap .",
+    "conf": 0.6842,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4841.jpg",
+    "target": "windel plus",
+    "raw_text": "windel play .",
+    "conf": 0.7222,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4382.jpg",
+    "target": "Revert",
+    "raw_text": "revent",
+    "conf": 0.5507,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P5574.jpg",
+    "target": "napa",
+    "raw_text": "NOP a",
+    "conf": 0.5405,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3301.jpg",
+    "target": "Fexo",
+    "raw_text": "4 Fexo",
+    "conf": 0.725,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2606.jpg",
+    "target": "Povital",
+    "raw_text": "2 Provided ,",
+    "conf": 0.6503,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4717.jpg",
+    "target": "diet",
+    "raw_text": "c.c.lr. etc.",
+    "conf": 0.7426,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5225.jpg",
+    "target": "rosu",
+    "raw_text": "Ros v",
+    "conf": 0.7196,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3940.jpg",
+    "target": "Tablet",
+    "raw_text": "Tab.",
+    "conf": 0.773,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4608.jpg",
+    "target": "nalbun",
+    "raw_text": "Naibun-2",
+    "conf": 0.784,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1363.jpg",
+    "target": "Tab. Aristovit-B",
+    "raw_text": "reb. axisinvito",
+    "conf": 0.616,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2937.jpg",
+    "target": "Algin",
+    "raw_text": "sign",
+    "conf": 0.725,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5303.jpg",
+    "target": "maxdol",
+    "raw_text": "Max clop",
+    "conf": 0.8248,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2460.jpg",
+    "target": "Nervoprx",
+    "raw_text": "Nenvopex 2",
+    "conf": 0.7217,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2502.jpg",
+    "target": "Defalin",
+    "raw_text": "2 Deakin .",
+    "conf": 0.7597,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3581.jpg",
+    "target": "Injection",
+    "raw_text": ". In. ) .",
+    "conf": 0.7092,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5338.jpg",
+    "target": "microcef",
+    "raw_text": "NIICO CF",
+    "conf": 0.5735,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5232.jpg",
+    "target": "afix",
+    "raw_text": "A fix",
+    "conf": 0.7869,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5383.jpg",
+    "target": "calboral",
+    "raw_text": "calbonal",
+    "conf": 0.8138,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2745.jpg",
+    "target": "Xyflo",
+    "raw_text": "2 1 1 \" My flo .",
+    "conf": 0.4444,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5079.jpg",
+    "target": "alcet",
+    "raw_text": "AICet .",
+    "conf": 0.7193,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2862.jpg",
+    "target": "Calcor-D",
+    "raw_text": "callers .",
+    "conf": 0.6757,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2234.jpg",
+    "target": "Normens",
+    "raw_text": "Normens .",
+    "conf": 0.8147,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3423.jpg",
+    "target": "Lantus",
+    "raw_text": "Loan tus .",
+    "conf": 0.6811,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3590.jpg",
+    "target": "Injection",
+    "raw_text": "-Corey .",
+    "conf": 0.7363,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2647.jpg",
+    "target": "Flubex",
+    "raw_text": "F tubes .",
+    "conf": 0.807,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2105.jpg",
+    "target": "Ubi Core",
+    "raw_text": "mbilaire .",
+    "conf": 0.7525,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1465.jpg",
+    "target": "m-lucas",
+    "raw_text": "2 miles .",
+    "conf": 0.6997,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1298.jpg",
+    "target": "Tab. Naprox",
+    "raw_text": "Tab. NIPO )P.",
+    "conf": 0.7048,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1954.jpg",
+    "target": "Estes",
+    "raw_text": "E.E. Stes",
+    "conf": 0.6678,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5128.jpg",
+    "target": "nexe",
+    "raw_text": "None",
+    "conf": 0.724,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1146.jpg",
+    "target": "Neurolin",
+    "raw_text": "\" Nemolin",
+    "conf": 0.6317,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1876.jpg",
+    "target": "Dexter",
+    "raw_text": "2 Dexti .",
+    "conf": 0.6867,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1336.jpg",
+    "target": "Xanra",
+    "raw_text": "2XANRA",
+    "conf": 0.6245,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3850.jpg",
+    "target": "Nacl",
+    "raw_text": "n ae ,",
+    "conf": 0.7713,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4924.jpg",
+    "target": "histacin",
+    "raw_text": "His taxis .",
+    "conf": 0.7761,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3597.jpg",
+    "target": "Iracet",
+    "raw_text": "Irca set",
+    "conf": 0.6767,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1736.jpg",
+    "target": "Seruh Mups",
+    "raw_text": "scrunt met",
+    "conf": 0.5621,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4792.jpg",
+    "target": "ceftazidime",
+    "raw_text": "eeffazetime",
+    "conf": 0.6373,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3025.jpg",
+    "target": "Bredicon",
+    "raw_text": "predicon .",
+    "conf": 0.8132,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2393.jpg",
+    "target": "Flemex Plus",
+    "raw_text": "Flumex Duo",
+    "conf": 0.8941,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4004.jpg",
+    "target": "Napa",
+    "raw_text": "naps .",
+    "conf": 0.8823,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4425.jpg",
+    "target": "Traxyl",
+    "raw_text": "Tra xyl",
+    "conf": 0.9497,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1731.jpg",
+    "target": "Endurex",
+    "raw_text": "Endurex",
+    "conf": 0.9242,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1711.jpg",
+    "target": "Clacef",
+    "raw_text": "1 Clacef .",
+    "conf": 0.7701,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2463.jpg",
+    "target": "Febusful",
+    "raw_text": "re bus .fut .",
+    "conf": 0.5551,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1441.jpg",
+    "target": "Vildamet",
+    "raw_text": "irliament of",
+    "conf": 0.635,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2940.jpg",
+    "target": "Cef-3",
+    "raw_text": "def- 3 .",
+    "conf": 0.919,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3140.jpg",
+    "target": "Biltin",
+    "raw_text": "oiltin .",
+    "conf": 0.8694,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3797.jpg",
+    "target": "Napa",
+    "raw_text": "rampa",
+    "conf": 0.7069,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2911.jpg",
+    "target": "Novelon Lite",
+    "raw_text": "Noveton life .",
+    "conf": 0.9019,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2968.jpg",
+    "target": "Fleme max",
+    "raw_text": "flemo max",
+    "conf": 0.8013,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3243.jpg",
+    "target": "Paloxi",
+    "raw_text": "Paloxi",
+    "conf": 0.9381,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3061.jpg",
+    "target": "Calcor-D",
+    "raw_text": "calcord .",
+    "conf": 0.884,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4050.jpg",
+    "target": "Brain.V",
+    "raw_text": "Brain-V",
+    "conf": 0.6309,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4797.jpg",
+    "target": "napa",
+    "raw_text": "' nips .",
+    "conf": 0.6223,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1689.jpg",
+    "target": "Nonum",
+    "raw_text": "avourium .",
+    "conf": 0.6556,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5488.jpg",
+    "target": "microgest",
+    "raw_text": "micers get",
+    "conf": 0.5933,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4147.jpg",
+    "target": "Lindac",
+    "raw_text": "lois in italo .",
+    "conf": 0.6596,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2206.jpg",
+    "target": "Gagwol",
+    "raw_text": "Gascoon .",
+    "conf": 0.7893,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3221.jpg",
+    "target": "Fixal",
+    "raw_text": "Axal",
+    "conf": 0.8314,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1725.jpg",
+    "target": "Biscor",
+    "raw_text": "1st result of",
+    "conf": 0.5674,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2154.jpg",
+    "target": "Synogen",
+    "raw_text": "synogen .",
+    "conf": 0.932,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4167.jpg",
+    "target": "Injection",
+    "raw_text": "sug .",
+    "conf": 0.608,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3648.jpg",
+    "target": "Nifin SR",
+    "raw_text": "nifin Sr .",
+    "conf": 0.755,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4978.jpg",
+    "target": "normal",
+    "raw_text": "Normal .",
+    "conf": 0.8989,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3605.jpg",
+    "target": "Ceftriaxone",
+    "raw_text": "ceff-trrigx one",
+    "conf": 0.589,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2014.jpg",
+    "target": "Fenadin",
+    "raw_text": "2 Finnish",
+    "conf": 0.578,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2881.jpg",
+    "target": "Norestin",
+    "raw_text": "Noresh's",
+    "conf": 0.6063,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1946.jpg",
+    "target": "Tab Cordca",
+    "raw_text": "Las Corsica .",
+    "conf": 0.5649,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2413.jpg",
+    "target": "Ascobex",
+    "raw_text": "4 Ascober .",
+    "conf": 0.8186,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P5345.jpg",
+    "target": "esmax",
+    "raw_text": "E.S snax",
+    "conf": 0.8623,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3007.jpg",
+    "target": "Frulac",
+    "raw_text": "\" \" - - A. A. A. A.O.M.LEM.LE .",
+    "conf": 0.3997,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3905.jpg",
+    "target": "Diet",
+    "raw_text": "Diet",
+    "conf": 0.815,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4454.jpg",
+    "target": "Sedil",
+    "raw_text": "Eedi I",
+    "conf": 0.7784,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4823.jpg",
+    "target": "meropen",
+    "raw_text": "Meropen",
+    "conf": 0.5215,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3013.jpg",
+    "target": "D-Rise",
+    "raw_text": "D-RISE",
+    "conf": 0.4811,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1598.jpg",
+    "target": "m-lucas 10",
+    "raw_text": "-m.lucos 10",
+    "conf": 0.5326,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4234.jpg",
+    "target": "Normal",
+    "raw_text": "normal",
+    "conf": 0.493,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2656.jpg",
+    "target": "Duracef",
+    "raw_text": "Duraeof .",
+    "conf": 0.6307,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2182.jpg",
+    "target": "Pain at calf",
+    "raw_text": "\" pain at calf",
+    "conf": 0.5046,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5069.jpg",
+    "target": "top",
+    "raw_text": "Top",
+    "conf": 0.8389,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1203.jpg",
+    "target": "Glymfa",
+    "raw_text": "2 1 Glymph",
+    "conf": 0.4398,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5493.jpg",
+    "target": "algin",
+    "raw_text": "Aign",
+    "conf": 0.719,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4426.jpg",
+    "target": "Fexofenadine",
+    "raw_text": "he Stefanadin",
+    "conf": 0.5276,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4544.jpg",
+    "target": "inj",
+    "raw_text": "INJ.",
+    "conf": 0.7509,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4031.jpg",
+    "target": "Injection",
+    "raw_text": "2 Days .",
+    "conf": 0.6901,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5183.jpg",
+    "target": "fuclav",
+    "raw_text": "Fuela v.",
+    "conf": 0.7406,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2597.jpg",
+    "target": "Bactrocin ointment",
+    "raw_text": "Baetrocin ointment",
+    "conf": 0.8835,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3396.jpg",
+    "target": "Aminosol",
+    "raw_text": "amingsol",
+    "conf": 0.9017,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5204.jpg",
+    "target": "nexe",
+    "raw_text": "NEXe",
+    "conf": 0.835,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4168.jpg",
+    "target": "Metro",
+    "raw_text": "metro",
+    "conf": 0.8541,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4584.jpg",
+    "target": "diet",
+    "raw_text": "Piel-",
+    "conf": 0.735,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5230.jpg",
+    "target": "diet",
+    "raw_text": "diet ,",
+    "conf": 0.8611,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2188.jpg",
+    "target": "Exium Mups",
+    "raw_text": "6 Exi um mertoi",
+    "conf": 0.4793,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3902.jpg",
+    "target": "Tablet",
+    "raw_text": "Tomb .",
+    "conf": 0.7309,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3774.jpg",
+    "target": "Injection",
+    "raw_text": "1 . Fig.",
+    "conf": 0.6244,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2070.jpg",
+    "target": "Calboral DX",
+    "raw_text": "Kallone IX .",
+    "conf": 0.5975,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1211.jpg",
+    "target": "Libidex",
+    "raw_text": "1 Libi dex .",
+    "conf": 0.7263,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4829.jpg",
+    "target": "xinc b",
+    "raw_text": "Xinc B.",
+    "conf": 0.8958,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3887.jpg",
+    "target": "Histal",
+    "raw_text": "tristal",
+    "conf": 0.7941,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5196.jpg",
+    "target": "loba-g",
+    "raw_text": "Lo Ba-GL",
+    "conf": 0.7849,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1214.jpg",
+    "target": "E-vit",
+    "raw_text": "2 E.n.f.",
+    "conf": 0.5963,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2525.jpg",
+    "target": "Purisal",
+    "raw_text": "purrisal",
+    "conf": 0.7988,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5552.jpg",
+    "target": "texit",
+    "raw_text": "' Text",
+    "conf": 0.8145,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4438.jpg",
+    "target": "Fluclox",
+    "raw_text": "F lucleux .",
+    "conf": 0.6611,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5319.jpg",
+    "target": "fexo",
+    "raw_text": "Fex 0",
+    "conf": 0.9307,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2864.jpg",
+    "target": "Lecor",
+    "raw_text": "lecox .",
+    "conf": 0.8616,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1308.jpg",
+    "target": "Tab. Amitip",
+    "raw_text": "Teb. Amilip I",
+    "conf": 0.7585,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2333.jpg",
+    "target": "Fossical D",
+    "raw_text": "Fossical D.",
+    "conf": 0.9085,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2734.jpg",
+    "target": "Fexit",
+    "raw_text": "Fexit .",
+    "conf": 0.7479,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2283.jpg",
+    "target": "Esprazo",
+    "raw_text": "6 Espsato",
+    "conf": 0.6643,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5412.jpg",
+    "target": "cefaclav",
+    "raw_text": "ce-faclav .",
+    "conf": 0.8058,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3111.jpg",
+    "target": "Ceftriaxone",
+    "raw_text": "Cufurcoxime",
+    "conf": 0.7818,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5067.jpg",
+    "target": "flux",
+    "raw_text": "Flux",
+    "conf": 0.901,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3248.jpg",
+    "target": "Nidocard RTD",
+    "raw_text": "Nickecard Rtd",
+    "conf": 0.7309,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2213.jpg",
+    "target": "Garcon",
+    "raw_text": "Garson .",
+    "conf": 0.8032,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2755.jpg",
+    "target": "Tory",
+    "raw_text": "1 Forty .",
+    "conf": 0.771,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3510.jpg",
+    "target": "Napa",
+    "raw_text": "napa",
+    "conf": 0.8772,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3394.jpg",
+    "target": "Nutridex",
+    "raw_text": "nutrider",
+    "conf": 0.7522,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5297.jpg",
+    "target": "etorac",
+    "raw_text": "E forac",
+    "conf": 0.7223,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1192.jpg",
+    "target": "Indiver",
+    "raw_text": "2ndiver .",
+    "conf": 0.7286,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1138.jpg",
+    "target": "Omastin",
+    "raw_text": "1 . Omastin .",
+    "conf": 0.7342,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4631.jpg",
+    "target": "clexane",
+    "raw_text": "claxame .",
+    "conf": 0.8375,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4176.jpg",
+    "target": "Trevox",
+    "raw_text": "Trevox .",
+    "conf": 0.8675,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3002.jpg",
+    "target": "Coralcal-D",
+    "raw_text": "Cornelcal D",
+    "conf": 0.7177,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4025.jpg",
+    "target": "Tablet",
+    "raw_text": "Tab .",
+    "conf": 0.7233,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4927.jpg",
+    "target": "budicort",
+    "raw_text": "Budget",
+    "conf": 0.7154,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5343.jpg",
+    "target": "n-max",
+    "raw_text": "N-Max",
+    "conf": 0.8725,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4403.jpg",
+    "target": "Maxpro",
+    "raw_text": "place per view .",
+    "conf": 0.7166,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3728.jpg",
+    "target": "Vancomycin",
+    "raw_text": "Vancomycin",
+    "conf": 0.8224,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2811.jpg",
+    "target": "Cefaclav",
+    "raw_text": "Cefaelan",
+    "conf": 0.8088,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4459.jpg",
+    "target": "Diet",
+    "raw_text": "Diet :",
+    "conf": 0.7766,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5378.jpg",
+    "target": "don-a",
+    "raw_text": "Don-A",
+    "conf": 0.7902,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3383.jpg",
+    "target": "Omeprazole",
+    "raw_text": "O mepricable",
+    "conf": 0.6806,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3278.jpg",
+    "target": "Cotnim",
+    "raw_text": "cott ,",
+    "conf": 0.3564,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2421.jpg",
+    "target": "Luminus",
+    "raw_text": "Luminus .",
+    "conf": 0.8726,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2436.jpg",
+    "target": "Afix",
+    "raw_text": "afix .",
+    "conf": 0.8586,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1222.jpg",
+    "target": "neclufe",
+    "raw_text": "2 . Neewife .",
+    "conf": 0.6992,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4962.jpg",
+    "target": "onaseron",
+    "raw_text": "ONASERON",
+    "conf": 0.8836,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5147.jpg",
+    "target": "norium",
+    "raw_text": "Norium",
+    "conf": 0.8496,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2480.jpg",
+    "target": "Bilfast",
+    "raw_text": "Bilfast I",
+    "conf": 0.7857,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1963.jpg",
+    "target": "Arth A max",
+    "raw_text": "ARTH.A.max .",
+    "conf": 0.5533,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4733.jpg",
+    "target": "solupred",
+    "raw_text": "Soilopre a",
+    "conf": 0.7056,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3943.jpg",
+    "target": "Ketorolac",
+    "raw_text": "6 Ketsrola",
+    "conf": 0.6371,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2060.jpg",
+    "target": "Delfrz",
+    "raw_text": "6 Delfort .",
+    "conf": 0.5769,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2411.jpg",
+    "target": "Napa one",
+    "raw_text": "I Napa One .",
+    "conf": 0.7391,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2707.jpg",
+    "target": "Oricef",
+    "raw_text": "osice-of",
+    "conf": 0.5512,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3669.jpg",
+    "target": "Remac",
+    "raw_text": "Remac",
+    "conf": 0.819,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3793.jpg",
+    "target": "Kacin",
+    "raw_text": "1kach .",
+    "conf": 0.8363,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4615.jpg",
+    "target": "tab",
+    "raw_text": "Tab.",
+    "conf": 0.819,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4219.jpg",
+    "target": "Capsule",
+    "raw_text": "Cap .",
+    "conf": 0.7889,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3088.jpg",
+    "target": "Esprazo",
+    "raw_text": "2 Espoazo",
+    "conf": 0.4888,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2732.jpg",
+    "target": "Esomax",
+    "raw_text": "Economics .",
+    "conf": 0.7824,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5502.jpg",
+    "target": "finix",
+    "raw_text": "finnix .",
+    "conf": 0.7221,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5098.jpg",
+    "target": "bilaxe",
+    "raw_text": "Biloxe .",
+    "conf": 0.8791,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4994.jpg",
+    "target": "linax plus",
+    "raw_text": "Linaxe Plus",
+    "conf": 0.8257,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3834.jpg",
+    "target": "Syrup",
+    "raw_text": "\" SYP.",
+    "conf": 0.737,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1657.jpg",
+    "target": "Calcor-D",
+    "raw_text": "caicor-o",
+    "conf": 0.7273,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1417.jpg",
+    "target": "Beklo",
+    "raw_text": "BEKIO",
+    "conf": 0.7295,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2540.jpg",
+    "target": "Algin",
+    "raw_text": "Algin .",
+    "conf": 0.9505,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5145.jpg",
+    "target": "nexe mups",
+    "raw_text": "we've more",
+    "conf": 0.5416,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4748.jpg",
+    "target": "omeprazole",
+    "raw_text": "Orneys a role",
+    "conf": 0.5077,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1661.jpg",
+    "target": "zimax",
+    "raw_text": "reissue ,",
+    "conf": 0.6711,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2500.jpg",
+    "target": "Clavutil",
+    "raw_text": "cravutil .",
+    "conf": 0.8175,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4155.jpg",
+    "target": "Tablet",
+    "raw_text": "Toto",
+    "conf": 0.6841,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3838.jpg",
+    "target": "Napa",
+    "raw_text": "napa .",
+    "conf": 0.9322,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3255.jpg",
+    "target": "Clopid",
+    "raw_text": "clop ,'d",
+    "conf": 0.8364,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5019.jpg",
+    "target": "dulox",
+    "raw_text": "Dulox",
+    "conf": 0.8665,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4993.jpg",
+    "target": "ceevit",
+    "raw_text": "leexit .",
+    "conf": 0.8488,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2979.jpg",
+    "target": "Broxolite",
+    "raw_text": "Bassolite .",
+    "conf": 0.8024,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2849.jpg",
+    "target": "Remmo",
+    "raw_text": "remmo .",
+    "conf": 0.9074,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5158.jpg",
+    "target": "fixgut",
+    "raw_text": "fix yet",
+    "conf": 0.6001,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2472.jpg",
+    "target": "Pronex",
+    "raw_text": "- Pironers .",
+    "conf": 0.8096,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3543.jpg",
+    "target": "Actrapid",
+    "raw_text": "Actrea pi'd",
+    "conf": 0.7698,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2274.jpg",
+    "target": "Nexum",
+    "raw_text": "Nexem .",
+    "conf": 0.7731,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1288.jpg",
+    "target": "Dophyllin",
+    "raw_text": "# prophylline .",
+    "conf": 0.7157,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1481.jpg",
+    "target": "Arth A Max",
+    "raw_text": "4 April stage .",
+    "conf": 0.5946,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3495.jpg",
+    "target": "Anadol",
+    "raw_text": "' Ana do !",
+    "conf": 0.6998,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2241.jpg",
+    "target": "Desolon",
+    "raw_text": "2 Demolon .",
+    "conf": 0.7078,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1391.jpg",
+    "target": "Tb. Calboral-D",
+    "raw_text": "T2 calborn )",
+    "conf": 0.4593,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3123.jpg",
+    "target": "Bizoran",
+    "raw_text": "Bizaon and",
+    "conf": 0.5679,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3727.jpg",
+    "target": "Imipenem",
+    "raw_text": "I myi penem",
+    "conf": 0.6287,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2230.jpg",
+    "target": "Aristovit-B",
+    "raw_text": "Aristoril-o",
+    "conf": 0.7017,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3733.jpg",
+    "target": "Napa",
+    "raw_text": "napa",
+    "conf": 0.9431,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3639.jpg",
+    "target": "Lasix",
+    "raw_text": "Lovrise",
+    "conf": 0.6869,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2655.jpg",
+    "target": "Nexe Mups",
+    "raw_text": "i nexe mups .",
+    "conf": 0.6246,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2304.jpg",
+    "target": "Rex",
+    "raw_text": "Rex 3",
+    "conf": 0.7904,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3419.jpg",
+    "target": "Algin",
+    "raw_text": "Algin .",
+    "conf": 0.7617,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2044.jpg",
+    "target": "Biscor max",
+    "raw_text": "\" Mistle-",
+    "conf": 0.6247,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1949.jpg",
+    "target": "Cildip 5",
+    "raw_text": "Caldie T.",
+    "conf": 0.5959,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2252.jpg",
+    "target": "Amitip",
+    "raw_text": "Armish !",
+    "conf": 0.5604,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5407.jpg",
+    "target": "relentus",
+    "raw_text": "RELE status .",
+    "conf": 0.7179,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1247.jpg",
+    "target": "Protio",
+    "raw_text": "Boston .",
+    "conf": 0.7143,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4407.jpg",
+    "target": "Voltalin",
+    "raw_text": "v. Stalin .",
+    "conf": 0.7042,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3856.jpg",
+    "target": "Amikacin",
+    "raw_text": "Amika c in",
+    "conf": 0.7453,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1297.jpg",
+    "target": "Cap. Esprazo",
+    "raw_text": "cup . Es.poaro",
+    "conf": 0.6063,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2889.jpg",
+    "target": "Cyclorox",
+    "raw_text": "cylchora",
+    "conf": 0.6448,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3784.jpg",
+    "target": "Syrup",
+    "raw_text": "Sy p.",
+    "conf": 0.6904,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4371.jpg",
+    "target": "Capsule",
+    "raw_text": "Cap.",
+    "conf": 0.6884,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2567.jpg",
+    "target": "Dexnaof",
+    "raw_text": "2 1 Devenant",
+    "conf": 0.4711,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P3753.jpg",
+    "target": "Folison",
+    "raw_text": "Folison .",
+    "conf": 0.8452,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1457.jpg",
+    "target": "Desfviz",
+    "raw_text": "3 Derhad",
+    "conf": 0.6629,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1513.jpg",
+    "target": "Napro A Plus",
+    "raw_text": "Nafro AFBlin .",
+    "conf": 0.7285,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4181.jpg",
+    "target": "Glarine",
+    "raw_text": "Ordarin",
+    "conf": 0.6747,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4145.jpg",
+    "target": "Diet",
+    "raw_text": "die 4 .",
+    "conf": 0.6165,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1637.jpg",
+    "target": "Dexilend",
+    "raw_text": " . Desailed",
+    "conf": 0.6911,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5134.jpg",
+    "target": "voxbone",
+    "raw_text": "VOX BOX",
+    "conf": 0.7722,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1241.jpg",
+    "target": "Delcalen",
+    "raw_text": "2 Deputies .",
+    "conf": 0.754,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4480.jpg",
+    "target": "metro",
+    "raw_text": "metro",
+    "conf": 0.9151,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4851.jpg",
+    "target": "nalbun-2.1",
+    "raw_text": "Ndbm-a.I.",
+    "conf": 0.7743,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2406.jpg",
+    "target": "Esipram",
+    "raw_text": "E sipreum .",
+    "conf": 0.8302,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4218.jpg",
+    "target": "Normal",
+    "raw_text": "normal",
+    "conf": 0.7439,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4042.jpg",
+    "target": "Tablet",
+    "raw_text": "Tans",
+    "conf": 0.829,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5402.jpg",
+    "target": "phylopen",
+    "raw_text": "phylopen .",
+    "conf": 0.7152,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5164.jpg",
+    "target": "doxiva",
+    "raw_text": "doxiva",
+    "conf": 0.8297,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1913.jpg",
+    "target": "Neobion",
+    "raw_text": "2 1 1 1 1 1 1 1 1 1 1 1 1 1 1",
+    "conf": 0.269,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1821.jpg",
+    "target": "Nufw",
+    "raw_text": "2 1 1 1 Nonfri-",
+    "conf": 0.5513,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3531.jpg",
+    "target": "Vasco",
+    "raw_text": "Vasco",
+    "conf": 0.9596,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5427.jpg",
+    "target": "lactomore",
+    "raw_text": "Lactomore",
+    "conf": 0.7467,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1985.jpg",
+    "target": "Dexter",
+    "raw_text": "2 Depute .",
+    "conf": 0.7349,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1817.jpg",
+    "target": "Deflacort",
+    "raw_text": "2 Deplace .",
+    "conf": 0.7319,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1339.jpg",
+    "target": "replastw",
+    "raw_text": "rephester .",
+    "conf": 0.7958,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3247.jpg",
+    "target": "Tiginor",
+    "raw_text": "Tiginos .",
+    "conf": 0.8757,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1380.jpg",
+    "target": "mirata",
+    "raw_text": "Niiwaka",
+    "conf": 0.5574,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1395.jpg",
+    "target": "D-cop",
+    "raw_text": "2D-cop",
+    "conf": 0.6828,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4658.jpg",
+    "target": "ceevit",
+    "raw_text": "Ceevis .",
+    "conf": 0.78,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2943.jpg",
+    "target": "Ferix-v",
+    "raw_text": "Fexip-v.",
+    "conf": 0.8513,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1283.jpg",
+    "target": "Gaviflux",
+    "raw_text": "6million .",
+    "conf": 0.5725,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2026.jpg",
+    "target": "Zymef Pro",
+    "raw_text": "syment to",
+    "conf": 0.5452,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3772.jpg",
+    "target": "Drop",
+    "raw_text": "drop",
+    "conf": 0.9197,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1289.jpg",
+    "target": "Fusil Plus",
+    "raw_text": "5 Fusil Plm.",
+    "conf": 0.8115,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2594.jpg",
+    "target": "Clonapex",
+    "raw_text": "Clona sex .",
+    "conf": 0.8273,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4630.jpg",
+    "target": "inj",
+    "raw_text": ". Ining .",
+    "conf": 0.7185,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1218.jpg",
+    "target": "Norium",
+    "raw_text": "1 Norium .",
+    "conf": 0.7418,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2837.jpg",
+    "target": "Seclo",
+    "raw_text": "5 See also",
+    "conf": 0.8159,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4363.jpg",
+    "target": "Voltalin",
+    "raw_text": "- Voltalin .",
+    "conf": 0.7534,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4668.jpg",
+    "target": "supp",
+    "raw_text": "Jump up .",
+    "conf": 0.8252,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2391.jpg",
+    "target": "Microcef",
+    "raw_text": "microof .",
+    "conf": 0.7454,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5133.jpg",
+    "target": "becobion",
+    "raw_text": "Beeobion .",
+    "conf": 0.9461,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5521.jpg",
+    "target": "nexe",
+    "raw_text": "wede .",
+    "conf": 0.8695,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1178.jpg",
+    "target": "Algin",
+    "raw_text": "Algin .",
+    "conf": 0.8272,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5132.jpg",
+    "target": "ornopain",
+    "raw_text": "ornopain .",
+    "conf": 0.8596,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2836.jpg",
+    "target": "Ocef",
+    "raw_text": "vocof .",
+    "conf": 0.6565,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4706.jpg",
+    "target": "clindacin",
+    "raw_text": "clindarin .",
+    "conf": 0.9139,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1445.jpg",
+    "target": "Cildip",
+    "raw_text": "2 2 1st leg",
+    "conf": 0.4037,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4213.jpg",
+    "target": "Omeprazole",
+    "raw_text": "\" Umpensureway",
+    "conf": 0.4142,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4390.jpg",
+    "target": "Maxsulin R",
+    "raw_text": "Maxsulin R.",
+    "conf": 0.8649,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4324.jpg",
+    "target": "Napa",
+    "raw_text": "2 Days .",
+    "conf": 0.7398,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2328.jpg",
+    "target": "Neuro-B",
+    "raw_text": "Neuro-",
+    "conf": 0.7057,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1570.jpg",
+    "target": "Neuroxen",
+    "raw_text": "2 Nemoxen .",
+    "conf": 0.7478,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4490.jpg",
+    "target": "diabetic",
+    "raw_text": "diabetic",
+    "conf": 0.9352,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1143.jpg",
+    "target": "Emlidus",
+    "raw_text": "6 Emilidus",
+    "conf": 0.618,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2827.jpg",
+    "target": "Ceftron",
+    "raw_text": "ceftron .",
+    "conf": 0.8713,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2139.jpg",
+    "target": "Febustat",
+    "raw_text": "rebumstut -",
+    "conf": 0.5815,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2722.jpg",
+    "target": "Filmet",
+    "raw_text": "FIL met .",
+    "conf": 0.8422,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5435.jpg",
+    "target": "apuldon",
+    "raw_text": "A publishers .",
+    "conf": 0.7143,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3445.jpg",
+    "target": "Cap.",
+    "raw_text": "carp .",
+    "conf": 0.7853,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1412.jpg",
+    "target": "cefotil plus",
+    "raw_text": "exFIFA Plus .",
+    "conf": 0.6766,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3376.jpg",
+    "target": "Nalbun",
+    "raw_text": "NOL BUN.",
+    "conf": 0.8257,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4890.jpg",
+    "target": "nebulization",
+    "raw_text": "Nebulization",
+    "conf": 0.944,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2644.jpg",
+    "target": "Bilan",
+    "raw_text": "6 Bilan",
+    "conf": 0.7093,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4442.jpg",
+    "target": "Omeprazole",
+    "raw_text": "comeplaces",
+    "conf": 0.6117,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2195.jpg",
+    "target": "Sperm Core",
+    "raw_text": "\" Green care .",
+    "conf": 0.5649,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5349.jpg",
+    "target": "texit",
+    "raw_text": "Fexit .",
+    "conf": 0.7783,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4587.jpg",
+    "target": "nintoin sr",
+    "raw_text": "Nintoin SK-",
+    "conf": 0.6907,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1836.jpg",
+    "target": "Biscor 5",
+    "raw_text": "3 Bristol .",
+    "conf": 0.6163,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5465.jpg",
+    "target": "premac",
+    "raw_text": "Prunae",
+    "conf": 0.7582,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4125.jpg",
+    "target": "Omeprazole",
+    "raw_text": "onepless",
+    "conf": 0.7082,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1906.jpg",
+    "target": "Dexter",
+    "raw_text": "2x.e.xts.c.",
+    "conf": 0.5493,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3272.jpg",
+    "target": "Tnaxyl",
+    "raw_text": "Tinaxy I",
+    "conf": 0.8057,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2263.jpg",
+    "target": "Neuro-B",
+    "raw_text": "Neuro-O.",
+    "conf": 0.7165,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1713.jpg",
+    "target": "Docopc",
+    "raw_text": "2DO core",
+    "conf": 0.6487,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1543.jpg",
+    "target": "Bisoren 5",
+    "raw_text": ". Br.soren 5",
+    "conf": 0.677,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3552.jpg",
+    "target": "Emistat",
+    "raw_text": "E mile start ,",
+    "conf": 0.5863,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3392.jpg",
+    "target": "Levothyroxine",
+    "raw_text": "Levothy routine",
+    "conf": 0.6576,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2074.jpg",
+    "target": "Algin",
+    "raw_text": "2 Algin .",
+    "conf": 0.818,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4830.jpg",
+    "target": "histal",
+    "raw_text": "Iristal 2",
+    "conf": 0.7654,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1121.jpg",
+    "target": "uliv",
+    "raw_text": "relix .",
+    "conf": 0.7718,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3311.jpg",
+    "target": "Pethidine",
+    "raw_text": "pethidine .",
+    "conf": 0.8624,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4864.jpg",
+    "target": "meropenem",
+    "raw_text": "neocoque ne on",
+    "conf": 0.4952,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4060.jpg",
+    "target": "Unatin",
+    "raw_text": "( U native .",
+    "conf": 0.6339,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2301.jpg",
+    "target": "Lerozol",
+    "raw_text": "lexozol :",
+    "conf": 0.7196,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1318.jpg",
+    "target": "Tab. Menoral",
+    "raw_text": "6.6. General",
+    "conf": 0.5519,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4747.jpg",
+    "target": "flamex",
+    "raw_text": "Flamex .",
+    "conf": 0.8205,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2561.jpg",
+    "target": "Vergon",
+    "raw_text": "vercyum .",
+    "conf": 0.72,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4848.jpg",
+    "target": "liberts",
+    "raw_text": "Libbers",
+    "conf": 0.5791,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3846.jpg",
+    "target": "Omeprazole",
+    "raw_text": "Oneprangle",
+    "conf": 0.7318,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2947.jpg",
+    "target": "Calboral D",
+    "raw_text": "calbosal ID",
+    "conf": 0.6788,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3197.jpg",
+    "target": "Xinc-B",
+    "raw_text": "XINC -B.",
+    "conf": 0.8701,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3674.jpg",
+    "target": "Meropenem",
+    "raw_text": "morespersen",
+    "conf": 0.6092,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1980.jpg",
+    "target": "Delfmz",
+    "raw_text": "Del Baz",
+    "conf": 0.5619,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2507.jpg",
+    "target": "Aristovit",
+    "raw_text": "Aristoril .",
+    "conf": 0.8246,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3795.jpg",
+    "target": "Injection",
+    "raw_text": "I y .",
+    "conf": 0.7447,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1520.jpg",
+    "target": "Xinc B",
+    "raw_text": "xinc B.",
+    "conf": 0.7675,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1881.jpg",
+    "target": "Etorix",
+    "raw_text": "6 2 EAST",
+    "conf": 0.4221,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4330.jpg",
+    "target": "Sidobac",
+    "raw_text": "5i dobec .",
+    "conf": 0.6784,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2412.jpg",
+    "target": "Motigut",
+    "raw_text": "motight (",
+    "conf": 0.7529,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2858.jpg",
+    "target": "Derolon",
+    "raw_text": "Description",
+    "conf": 0.8099,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3183.jpg",
+    "target": "Triject",
+    "raw_text": "Tree # of",
+    "conf": 0.7495,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3876.jpg",
+    "target": "Napa",
+    "raw_text": "napa .",
+    "conf": 0.7962,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1780.jpg",
+    "target": "Lubilax",
+    "raw_text": "tubil ax",
+    "conf": 0.6963,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1560.jpg",
+    "target": "Doxoven",
+    "raw_text": "pox oven .",
+    "conf": 0.6942,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3031.jpg",
+    "target": "Ace",
+    "raw_text": "All",
+    "conf": 0.8585,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4380.jpg",
+    "target": "Antazol",
+    "raw_text": "' Australia",
+    "conf": 0.6937,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1751.jpg",
+    "target": "Gerfon",
+    "raw_text": "Gervon .",
+    "conf": 0.6058,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4292.jpg",
+    "target": "Tofen",
+    "raw_text": "tifa",
+    "conf": 0.6377,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5064.jpg",
+    "target": "exium",
+    "raw_text": "Exit 2 in",
+    "conf": 0.6922,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2388.jpg",
+    "target": "Xiva",
+    "raw_text": "1 2 2 Xiva .",
+    "conf": 0.5363,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2800.jpg",
+    "target": "Napa One",
+    "raw_text": "wrappu one",
+    "conf": 0.7091,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5058.jpg",
+    "target": "loxodol",
+    "raw_text": "waxs do I",
+    "conf": 0.5315,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3194.jpg",
+    "target": "Napa",
+    "raw_text": "Napa",
+    "conf": 0.8716,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2153.jpg",
+    "target": "Baemax",
+    "raw_text": "\" Racemays",
+    "conf": 0.5231,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5379.jpg",
+    "target": "torax",
+    "raw_text": "To max",
+    "conf": 0.8094,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4948.jpg",
+    "target": "emistat",
+    "raw_text": "Emistat",
+    "conf": 0.8619,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1156.jpg",
+    "target": "Nabumet",
+    "raw_text": "2 1via fumed",
+    "conf": 0.6632,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1922.jpg",
+    "target": "Qtof",
+    "raw_text": "ceptor #",
+    "conf": 0.6698,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1651.jpg",
+    "target": "Fenix-V",
+    "raw_text": "Ferix -V.",
+    "conf": 0.7491,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4376.jpg",
+    "target": "Flamex",
+    "raw_text": "Flamex .",
+    "conf": 0.7839,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1592.jpg",
+    "target": "Dexter 60",
+    "raw_text": "Decstre GO",
+    "conf": 0.5499,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5283.jpg",
+    "target": "flemex",
+    "raw_text": "F leuners .",
+    "conf": 0.7827,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2458.jpg",
+    "target": "Todol",
+    "raw_text": "\" To do !",
+    "conf": 0.7354,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4860.jpg",
+    "target": "emistat",
+    "raw_text": "Empisios-",
+    "conf": 0.7212,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1387.jpg",
+    "target": "Esotid",
+    "raw_text": "E solid .",
+    "conf": 0.7831,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1950.jpg",
+    "target": "plaqriw plus",
+    "raw_text": "plagrin play",
+    "conf": 0.7147,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2469.jpg",
+    "target": "Mecol 0.5mg",
+    "raw_text": "Mear o'sing .",
+    "conf": 0.7248,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4347.jpg",
+    "target": "Roxadex",
+    "raw_text": "12oxadex .",
+    "conf": 0.8711,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3416.jpg",
+    "target": "Actrapid",
+    "raw_text": "aatreupid",
+    "conf": 0.7982,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2018.jpg",
+    "target": "Cefotil Plus",
+    "raw_text": "cetch ! P.P.P.M.",
+    "conf": 0.6115,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1356.jpg",
+    "target": "Prindof",
+    "raw_text": "Print export .",
+    "conf": 0.6711,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1541.jpg",
+    "target": "m-lucas 10",
+    "raw_text": "m-lucan 10",
+    "conf": 0.6925,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1860.jpg",
+    "target": "Calboral",
+    "raw_text": "0 Calbonnel .",
+    "conf": 0.7914,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2006.jpg",
+    "target": "Nexum mups 20",
+    "raw_text": "Neyers misss .",
+    "conf": 0.6487,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1340.jpg",
+    "target": "cap. Maxpro",
+    "raw_text": "Tap Maxeno",
+    "conf": 0.6484,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2402.jpg",
+    "target": "Ultrox",
+    "raw_text": "ultnow .",
+    "conf": 0.8962,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2575.jpg",
+    "target": "Napa Extend",
+    "raw_text": "Napa Extend",
+    "conf": 0.815,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1430.jpg",
+    "target": "Flugal",
+    "raw_text": "off-flight .",
+    "conf": 0.7068,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3588.jpg",
+    "target": "Diet",
+    "raw_text": "Dief .",
+    "conf": 0.5675,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3159.jpg",
+    "target": "Cefixim",
+    "raw_text": "eccgix ,",
+    "conf": 0.7544,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1858.jpg",
+    "target": "mig",
+    "raw_text": "mining",
+    "conf": 0.6769,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1819.jpg",
+    "target": "m-lucas",
+    "raw_text": "from Africa .",
+    "conf": 0.6759,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4460.jpg",
+    "target": "Diabetic",
+    "raw_text": "Diabetic",
+    "conf": 0.7369,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2807.jpg",
+    "target": "Sekorin",
+    "raw_text": "sekonia .",
+    "conf": 0.9138,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3613.jpg",
+    "target": "Syrup",
+    "raw_text": "sys . Sep",
+    "conf": 0.5814,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3426.jpg",
+    "target": "Emistat",
+    "raw_text": "Emitist at",
+    "conf": 0.6979,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2443.jpg",
+    "target": "Myolax",
+    "raw_text": "myolax",
+    "conf": 0.8596,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3717.jpg",
+    "target": "Tablet",
+    "raw_text": "Taib",
+    "conf": 0.7075,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2641.jpg",
+    "target": "Sergel",
+    "raw_text": "Sergele .",
+    "conf": 0.7271,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4198.jpg",
+    "target": "Tablet",
+    "raw_text": "Ta b.",
+    "conf": 0.7096,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4236.jpg",
+    "target": "Fuclav",
+    "raw_text": "Fuclav",
+    "conf": 0.7065,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1969.jpg",
+    "target": "uliv 1",
+    "raw_text": "ulin ,",
+    "conf": 0.625,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P4486.jpg",
+    "target": "fenadin",
+    "raw_text": "Fexefe radio in",
+    "conf": 0.6153,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1871.jpg",
+    "target": "verqon",
+    "raw_text": "over going on",
+    "conf": 0.7617,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2744.jpg",
+    "target": "Napronex",
+    "raw_text": "napronex .",
+    "conf": 0.8195,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P1626.jpg",
+    "target": "Nuvifer",
+    "raw_text": "Nuvifer .",
+    "conf": 0.848,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3743.jpg",
+    "target": "Norsol",
+    "raw_text": "Norso ! .",
+    "conf": 0.9037,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3966.jpg",
+    "target": "Montair",
+    "raw_text": "montaire",
+    "conf": 0.7705,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1677.jpg",
+    "target": "Algin",
+    "raw_text": "8 Bryan .",
+    "conf": 0.5606,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1221.jpg",
+    "target": "Peridon",
+    "raw_text": "1 Peridon .",
+    "conf": 0.7212,
+    "seen_in_train": false
+  },
+  {
+    "filename": "P2098.jpg",
+    "target": "Radiflex Plus",
+    "raw_text": "newsolve play",
+    "conf": 0.5454,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1851.jpg",
+    "target": "Pama Serg",
+    "raw_text": "2 Pama temp",
+    "conf": 0.5666,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1418.jpg",
+    "target": "TPC",
+    "raw_text": "tple .",
+    "conf": 0.7807,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1700.jpg",
+    "target": "Don A",
+    "raw_text": "Don A.",
+    "conf": 0.6821,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2361.jpg",
+    "target": "Rivotril",
+    "raw_text": "2 Rivotnik .",
+    "conf": 0.6399,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3318.jpg",
+    "target": "Omeprazole",
+    "raw_text": "0megazzle",
+    "conf": 0.7842,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5356.jpg",
+    "target": "texit",
+    "raw_text": "text .",
+    "conf": 0.5139,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1235.jpg",
+    "target": "Bislol 5",
+    "raw_text": "2 Bristol s",
+    "conf": 0.6108,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5166.jpg",
+    "target": "ambrox",
+    "raw_text": "Ambro X",
+    "conf": 0.875,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5313.jpg",
+    "target": "myolax",
+    "raw_text": "11 May02AX",
+    "conf": 0.5339,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5474.jpg",
+    "target": "moxibac",
+    "raw_text": "Moxi Bac",
+    "conf": 0.8597,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2250.jpg",
+    "target": "Neuro-B",
+    "raw_text": "newsses .",
+    "conf": 0.6025,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3615.jpg",
+    "target": "Xinc",
+    "raw_text": "Xine",
+    "conf": 0.8268,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1349.jpg",
+    "target": "xinc B",
+    "raw_text": "xinc B.",
+    "conf": 0.7443,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3619.jpg",
+    "target": "Retinol",
+    "raw_text": "retino !",
+    "conf": 0.8501,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5014.jpg",
+    "target": "amdocal",
+    "raw_text": "A medical",
+    "conf": 0.8754,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4152.jpg",
+    "target": "Cefixime",
+    "raw_text": "ecific gain .",
+    "conf": 0.6121,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5424.jpg",
+    "target": "torax",
+    "raw_text": "Torax",
+    "conf": 0.8351,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4676.jpg",
+    "target": "vancomycin",
+    "raw_text": "Vancouver Magic in",
+    "conf": 0.7054,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4062.jpg",
+    "target": "Tablet",
+    "raw_text": "Tab.",
+    "conf": 0.7755,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4571.jpg",
+    "target": "cosec",
+    "raw_text": "coxed",
+    "conf": 0.6276,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3379.jpg",
+    "target": "Ceevit",
+    "raw_text": "Ceevit .",
+    "conf": 0.9559,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3253.jpg",
+    "target": "Anadol",
+    "raw_text": "A nadol",
+    "conf": 0.7019,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P1350.jpg",
+    "target": "Filwel",
+    "raw_text": "5 Filmset .",
+    "conf": 0.7037,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P3388.jpg",
+    "target": "Mesacol",
+    "raw_text": "me'sa coi",
+    "conf": 0.7558,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2651.jpg",
+    "target": "Gavisus",
+    "raw_text": "gavisus .",
+    "conf": 0.8377,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4679.jpg",
+    "target": "ceevit",
+    "raw_text": "ceervist .",
+    "conf": 0.6612,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P5529.jpg",
+    "target": "liquid",
+    "raw_text": "liquid .",
+    "conf": 0.8256,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2650.jpg",
+    "target": "Filofer",
+    "raw_text": "filofer-",
+    "conf": 0.7141,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4678.jpg",
+    "target": "p/c",
+    "raw_text": "PIC",
+    "conf": 0.8217,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4807.jpg",
+    "target": "nalbun 2",
+    "raw_text": "Nalbun-L",
+    "conf": 0.9006,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4431.jpg",
+    "target": "Bislol",
+    "raw_text": "Bislol",
+    "conf": 0.7875,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P2442.jpg",
+    "target": "Nexe",
+    "raw_text": "6 Next",
+    "conf": 0.7931,
+    "seen_in_train": true
+  },
+  {
+    "filename": "P4412.jpg",
+    "target": "Ceftriaxone",
+    "raw_text": "CEFFniscona",
+    "conf": 0.7372,
+    "seen_in_train": true
+  }
+]

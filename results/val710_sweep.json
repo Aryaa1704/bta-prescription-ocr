@@ -1,0 +1,47 @@
+[
+  {
+    "strategy": "raw",
+    "exact_match_pct": 9.44,
+    "mean_cer": 0.5982,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 89.15,
+    "dangerous_err_pct": 1.41,
+    "clinical_risk": 1.9239
+  },
+  {
+    "strategy": "naive_snap",
+    "exact_match_pct": 60.99,
+    "mean_cer": 0.3018,
+    "abstain_pct": 0.0,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 39.01,
+    "clinical_risk": 3.9014
+  },
+  {
+    "strategy": "gated_t65_m3",
+    "exact_match_pct": 36.06,
+    "mean_cer": 0.596,
+    "abstain_pct": 56.76,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 7.18,
+    "clinical_risk": 1.2859
+  },
+  {
+    "strategy": "gated_t72_m4",
+    "exact_match_pct": 26.06,
+    "mean_cer": 0.7125,
+    "abstain_pct": 69.72,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 4.23,
+    "clinical_risk": 1.1197
+  },
+  {
+    "strategy": "gated_t78_m5",
+    "exact_match_pct": 19.3,
+    "mean_cer": 0.7875,
+    "abstain_pct": 77.61,
+    "invalid_err_pct": 0.0,
+    "dangerous_err_pct": 3.1,
+    "clinical_risk": 1.0859
+  }
+]
