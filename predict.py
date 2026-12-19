@@ -7,11 +7,11 @@ Required CLI interface:
 
 import argparse
 import csv
-import urllib.request
 import zipfile
 from pathlib import Path
 from typing import List
 
+import gdown
 import torch
 from PIL import Image
 from transformers import TrOCRProcessor, VisionEncoderDecoderModel
@@ -19,28 +19,29 @@ from transformers import TrOCRProcessor, VisionEncoderDecoderModel
 from postprocess import LexiconMatcher
 
 DEFAULT_WEIGHTS_DIR = Path(__file__).resolve().parent / "weights" / "trocr-base-handwritten"
-WEIGHTS_RELEASE_URL = "https://github.com/Aryaa1704/bta-prescription-ocr/releases/download/v1.0.0/weights_grpo.zip"
+WEIGHTS_GDRIVE_ID = "1vp8fEkYKKRgiDon9qmcy9rQx85xfyOHr"
+WEIGHTS_DRIVE_URL = "https://drive.google.com/drive/folders/1hRDmSoWfYbv2fuLVhXF272SrbYowSIb7"
 FALLBACK_MODEL_ID = "microsoft/trocr-base-handwritten"
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff"}
 
 
 def ensure_weights(weights_dir: Path) -> str:
-    """Ensure fine-tuned SFT+GRPO weights exist locally; download from GitHub Release if missing."""
+    """Ensure fine-tuned SFT+GRPO weights exist locally; download from Google Drive if missing."""
     safetensors_path = weights_dir / "model.safetensors"
     if safetensors_path.exists():
         return str(weights_dir)
     weights_dir.mkdir(parents=True, exist_ok=True)
     zip_path = weights_dir.parent / "weights_grpo.zip"
     try:
-        print(f"Downloading fine-tuned weights from {WEIGHTS_RELEASE_URL} ...")
-        urllib.request.urlretrieve(WEIGHTS_RELEASE_URL, zip_path)
+        print(f"Downloading fine-tuned weights from Google Drive ({WEIGHTS_DRIVE_URL}) ...")
+        gdown.download(id=WEIGHTS_GDRIVE_ID, output=str(zip_path), quiet=False)
         with zipfile.ZipFile(zip_path, "r") as zf:
             zf.extractall(weights_dir)
         zip_path.unlink(missing_ok=True)
         if safetensors_path.exists():
             return str(weights_dir)
     except Exception as e:
-        print(f"Warning: could not download release weights ({e}); falling back to {FALLBACK_MODEL_ID}.")
+        print(f"Warning: could not download Drive weights ({e}); falling back to {FALLBACK_MODEL_ID}.")
     return FALLBACK_MODEL_ID
 
 

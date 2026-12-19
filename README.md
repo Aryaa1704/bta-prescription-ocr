@@ -31,6 +31,8 @@ pip install -r requirements.txt
 python predict.py --images <IMAGES_DIR> --lexicon <LEXICON_FILE> --out preds.csv
 ```
 
+> **Fine-Tuned Model Weights:** On first run in a clean environment, `predict.py` automatically downloads `weights_grpo.zip` (SFT + GRPO fine-tuned `TrOCR-base-handwritten`, ~1.2 GB) from Google Drive (`https://drive.google.com/drive/folders/1hRDmSoWfYbv2fuLVhXF272SrbYowSIb7`) and extracts them into `weights/trocr-base-handwritten/`.
+
 Example on the assessment test set:
 ```bash
 python predict.py --images data/extracted/Dataset/Test_Set_500 --lexicon splits/lexicon_train.txt --out preds.csv

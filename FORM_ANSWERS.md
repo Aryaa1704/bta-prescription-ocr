@@ -2,7 +2,7 @@
 
 ## 1. GitHub repository link *
 `https://github.com/Aryaa1704/bta-prescription-ocr`
-*(Includes full source code, `README.md`, `requirements.txt`, `bta_colab_train.ipynb`, `rl_env.py`, `test_reward_hacking.py`, and fine-tuned SFT+GRPO weights via GitHub Release `v1.0.0` auto-downloaded by `predict.py`. `data/` and `splits/` are excluded via `.gitignore`.)*
+*(Includes full source code, `README.md`, `requirements.txt`, `bta_colab_train.ipynb`, `rl_env.py`, `test_reward_hacking.py`, and fine-tuned SFT+GRPO weights hosted on Google Drive: `https://drive.google.com/drive/folders/1hRDmSoWfYbv2fuLVhXF272SrbYowSIb7` — auto-downloaded by `predict.py` on first run. `data/` and `splits/` are excluded via `.gitignore`.)*
 
 ## 2. Link to preds.csv for the test images, produced by your predict.py *
 `https://github.com/Aryaa1704/bta-prescription-ocr/blob/main/preds.csv`
