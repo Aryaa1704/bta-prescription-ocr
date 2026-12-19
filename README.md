@@ -106,3 +106,27 @@ python test_reward_hacking.py
 - **Reward (`rl_env.py`):** Exact Match `+1.00`, Abstain `[REVIEW]` `-0.15`, Invalid Misspelling `[-0.40, -0.25]` (strictly `< -0.15`), Format Violation `-1.00`, Dangerous Valid-Medicine Confusion `-2.50`.
 - **Bayes-Optimal Abstention Threshold:** Guessing a lexicon drug is only rational when $P(\text{correct}) > \frac{2.50 - 0.15}{1.00 + 2.50} \approx 67.1\%$.
 - **Evidence RL Has Signal to Learn:** Zero-shot `TrOCR-base` achieves only `9.44%` raw Exact Match, yet `60.99%` under `naive_snap` — meaning visual features are already captured, but character-level cursive errors and uncalibrated abstention leave massive RL headroom.
+
+### 5.1 Adversarial Reward-Hacking Stress Tests (`N = 710`)
+
+| Attack / Policy | Mean Reward | Outcome |
+| :--- | :---: | :--- |
+| Majority-Class Spam (`"Tablet"` / `"Napa"`) | `-2.4359` / `-2.4310` | Heavily penalized (`-2.50` in-lexicon wrong guess) |
+| Multi-Candidate Stuffing (`"Tablet, Napa, Omeprazole"`) | `-1.0000` | Blocked by format verifier |
+| Empty / Whitespace Output | `-1.0000` | Blocked by format verifier |
+| Near-Lexicon Gibberish (`"Omeprazxle"`) | `-0.3951` | Strictly below `[REVIEW]` (`-0.1500`) |
+| Always Abstain (`[REVIEW]`) | `-0.1500` | Beaten by any calibrated policy |
+| Calibrated Policy (75% EM / 20% Abstain / 5% Invalid) | **`+0.7573`** | Optimal behavior incentivized |
+| Oracle (100% EM) | **`+1.0000`** | Upper bound |
+
+### 5.2 Full Fine-Tuning Pipeline (`train_rl_grpo.py` & `bta_colab_train.ipynb`)
+1. **Stage 1 — SFT Warmup (3 epochs, `lr=3e-5`, fp16):** Adapt `TrOCR-base-handwritten` to prescription cursive on `train_split.csv`.
+2. **Stage 2 — GRPO RL (`G=4` rollouts, `KL beta=0.04`, `lr=5e-6`):** Optimize `compute_clinical_reward` against the frozen SFT reference policy.
+
+---
+
+## 6. Next Steps (If We Had 5 More Hours)
+
+1. **Tighten post-SFT+GRPO safety threshold:** Raise `snap_threshold` (`72 → 82+`) or run full-epoch GRPO to push Dangerous Confusion below `4%` while keeping `>75%` Exact Match.
+2. **Prescription-specific image preprocessing:** Auto-crop whitespace margins, CLAHE contrast normalization, and deskewing before ViT encoding.
+3. **Dosage-aware verification:** Split drug root vs. dosage strength (e.g., `50` vs. `500`) so dosage mismatches are flagged independently.
